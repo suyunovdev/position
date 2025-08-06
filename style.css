@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* background: green; */
+}
+
+header {
+  background: white;
+  padding: 20px;
+  top: 0;
+  left: 0;
+  right: 0;
+  position: sticky;
+  z-index: 9;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 40%;
+}
+
+.hero {
+  background-image: url("./bgsa.png");
+  width: 100%;
+  height: 80vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.black {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: rgba(0, 0, 0, 0.301);
+}
+
+.absolute {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: absolute;
+  width: 70%;
+  top: 150px;
+  margin: 0 auto;
+  z-index: 9;
+}
+.bir {
+  width: 237px;
+  height: 237px;
+  background: red;
+}
+
+.one {
+  width: 411px;
+  height: 209px;
+  background: red;
+  border-radius: 100px;
+}
+
+.position {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.relative {
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: absolute;
+  width: 100%;
+  top: 300px;
+}
+.ikki {
+  width: 237px;
+  height: 209px;
+  background: green;
+}
